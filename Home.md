@@ -3,9 +3,9 @@
 - `-m` or `--minimize`: Starts the application in a minimized state.
 
 ## Example Timeout Durations:
-- `NoDoz -t 8h 47m 22s`
+- `NoDoz -t 8h47m22s`
 - `NoDoz -t 8h`
-- `NoDoz -t 47m 22s`
+- `NoDoz -t 47m22s`
 - `NoDoz -t 47m`
 - `NoDoz -t 22s`
 
