@@ -1,5 +1,5 @@
 # Command line switches
-- `-t` or `--timeout`: Specify a timeout duration. Use the format `00h 00m 00s`. All elements are optional, as long as at least one is provided. Time periods other than hours, minutes, and seconds are not supported.
+- `-t` or `--timeout`: Specify a timeout duration. Use the format `00h00m00s`. All elements are optional, as long as at least one is provided. Time periods other than hours, minutes, and seconds are not supported.
 - `-m` or `--minimize`: Starts the application in a minimized state.
 
 ## Example Timeout Durations:
