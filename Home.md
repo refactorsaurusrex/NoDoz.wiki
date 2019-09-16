@@ -13,6 +13,7 @@
 - `Esc`: Minimize to system tray.
 - `X`: Exit the application.
 - `H`: Open the NoDoz wiki.
+- `E`: Edit the current timeout duration.
 
 # System Tray Icon
 - `Left Click`: Open the main window.
